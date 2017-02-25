@@ -1,7 +1,5 @@
 ## SharedPreferenceHelper
 
-This class is used for performing operation on android shared preferences.
-
 ### Usage
 
 This class is used for performing operation on android shared preferences.
