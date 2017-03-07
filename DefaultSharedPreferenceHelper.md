@@ -1,6 +1,6 @@
 This class is used for getting info from default android shared preference file.
 
-### Usage
+## Usage
 
 ``` java
 SharedPreferenceHelper.getString(yourContext, yourKey, defaultValue);
