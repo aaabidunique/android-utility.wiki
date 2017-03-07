@@ -1,21 +1,26 @@
-## SharedPreferenceHelper
+This class is used for performing operation on user defined android shared preference file.
 
-### Usage
-
-This class is used for performing operation on android shared preferences.
+## Usage
 
 ``` java
 SharedPreferenceHelper.getString(yourContext, yourKey, defaultValue);
 ```
+Above method is used to get the string value from default shared preference file.
+
 ``` java
 SharedPreferenceHelper.getString(yourContext, yourFileName, yourKey, defaultValue);
 ```
+Above method is used to get the string value from user-defined shared preference file.
+
 ``` java
 SharedPreferenceHelper.setString(yourContext, yourKey, value);
 ```
+Above method is used to set the string value to default shared preference file.
+
 ``` java
 SharedPreferenceHelper.setString(yourContext, yourFileName, yourKey, value);
 ```
+Above method is used to get the string value from user-defined shared preference file.
 ``` java
 SharedPreferenceHelper.getInt(yourContext, yourKey, defaultValue);
 ```
