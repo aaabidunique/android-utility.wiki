@@ -1,3 +1,5 @@
+This class will be providing utility related to the android clipboard.
+
 ## Usage
 
 ``` java
