@@ -1,8 +1,6 @@
-## ClipBoardUtility
-This class is used for performing android clipboard related operation.
-
-### Usage
+## Usage
 
 ``` java
 ClipBoardUtility.copyToClipboard(yourContext, label, content);
 ```
+Above method is used to copy a content to android clipboard.
