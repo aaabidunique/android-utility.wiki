@@ -18,7 +18,7 @@ allprojects {
 
 ## Dependency
 
-[![JitPack](https://img.shields.io/jitpack/v/jitpack/maven-simple.svg)]()
+[![JitPack](https://img.shields.io/jitpack/v/jitpack/maven-simple.svg)](https://jitpack.io/#aaabidunique/android-utility)
 Add this to your module's `build.gradle` file (make sure to change LATEST with the version in the JitPack badge above):
 
 ```gradle
