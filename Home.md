@@ -9,19 +9,19 @@ Welcome to the **android-utility** wiki!
 
 #### Support Operations
 
--  `Validation`
-  + [ValidationUtility](https://github.com/aaabidunique/android-utility/wiki/Usage)
+- `Validation`
+  + [ValidationUtility](https://github.com/aaabidunique/android-utility/wiki/Usage#validationutility)
 
--  `Utility`
-  + [ActionUtility](https://github.com/aaabidunique/android-utility/wiki/Usage)
-  + [ClipboardUtility](https://github.com/aaabidunique/android-utility/wiki/Usage)
-  + [SoftwareUtility](https://github.com/aaabidunique/android-utility/wiki/Usage)
-  + [WifiUtility](https://github.com/aaabidunique/android-utility/wiki/Usage)
+- `Utility`
+  + [ActionUtility](https://github.com/aaabidunique/android-utility/wiki/Usage#actionutility)
+  + [ClipboardUtility](https://github.com/aaabidunique/android-utility/wiki/Usage#clipboardutility)
+  + [SoftwareUtility](https://github.com/aaabidunique/android-utility/wiki/Usage#softwareutility)
+  + [WifiUtility](https://github.com/aaabidunique/android-utility/wiki/Usage#wifiutility)
 
 - `Helper`
-  + [DefaultSharedPreferenceHelper](https://github.com/aaabidunique/android-utility/wiki/Usage)
-  + [SharedPreferenceHelper](https://github.com/aaabidunique/android-utility/wiki/Usage)
+  + [DefaultSharedPreferenceHelper](https://github.com/aaabidunique/android-utility/wiki/Usage#defaultsharedpreferencehelper)
+  + [SharedPreferenceHelper](https://github.com/aaabidunique/android-utility/wiki/Usage#sharedpreferencehelper)
 
 - `apk`
-  + [ApkParser](https://github.com/aaabidunique/android-utility/wiki/Usage)
-  + [AppManager](https://github.com/aaabidunique/android-utility/wiki/Usage)
+  + [ApkParser](https://github.com/aaabidunique/android-utility/wiki/Usage#appmanager)
+  + [AppManager](https://github.com/aaabidunique/android-utility/wiki/Usage#apkparser)
